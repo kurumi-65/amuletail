@@ -70,6 +70,12 @@ header {
     text-align: center;
 }
 
+.headerText{
+    @media ( width <= 768px ) {
+        padding: 1.5rem;
+    }
+}
+
 .site-header-navbtn {
     display: none;
 }
@@ -168,8 +174,8 @@ header {
         position: absolute;
         border: none;
         background-color: transparent;
-        top: 7.5%;
-        left: 5%;
+        top: 20%;
+        right: 4%;
         z-index: 100;
         transform: translateY(-40%);
     }
@@ -241,6 +247,16 @@ header {
     font-size: 1.6rem;
     color: #F5CBA7;
     font-weight: bold;
+    @media (width <= 768px) {
+        text-align: center;
+    }
+}
+
+.main-text br {
+    display: none;
+    @media (width <= 768px) {
+        display: inline; 
+    }
 }
 
 .main-pic {
@@ -306,6 +322,10 @@ header {
     z-index: -1;
     left: 3%;
     top: 55%;
+
+    @media (width <= 768px) {
+        top: 23%;
+    }
 }
 
 .concept-img2 {
@@ -314,6 +334,9 @@ header {
     z-index: -1;
     right: 5%;
     top: 100%;
+     @media (width <= 768px) {
+        top: 85%;
+    }
 }
 
 
@@ -415,6 +438,10 @@ footer ul {
     font-size: 1.4rem;
     gap: 1rem;
     justify-content: center;
+
+     @media (width <= 768px) {
+        font-size: 1rem;
+    }
 }
 
 .footer-menu {
