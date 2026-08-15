@@ -44,7 +44,7 @@ header {
     /* background-color: #FCFADF; */
     position: relative;
     z-index: 1000;
-    background-image: url(/img/bg-img.png);
+    background-image: url(./img/bg-img.png);
     background-size: contain;
     /* background-position: 0 -20px; */
     height: 200px;  
